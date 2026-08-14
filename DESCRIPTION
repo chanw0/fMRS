@@ -1,0 +1,52 @@
+Package: fMRS
+Type: Package
+Title: Function-Informed Microbial Risk Score Framework
+Version: 0.1.0
+Date: 2025-08-14
+Authors@R:
+    c(person("Chan", "Wang", email = "Chan.Wang@nyulangone.org", role = c("cre", "aut")),
+      person("Huilin", "Li", email = "Huilin.Li@nyulangone.org", role = "aut"))
+Description: The function-informed microbial risk score ('fMRS') framework
+    converts high-dimensional microbiome data into a summarized risk score
+    that can be used to measure and predict disease susceptibility. Building
+    on the original microbial risk score ('MRS') framework, 'fMRS' employs
+    existing microbial association methods, such as 'ANCOM-BC2', 'ALDEx2',
+    and 'MaAsLin2', to identify microbial taxa associated with disease using
+    discovery samples. It then expands the identified taxa set by
+    incorporating additional taxa with high functional similarity, based on
+    externally derived taxon-taxon functional similarity information. The
+    final 'fMRS' is defined as the alpha diversity or weighted risk score of
+    the resulting function-informed microbial sub-community. Grid search,
+    ensembling, and AUC evaluation are used to determine the optimal tuning
+    parameters and identify the final predictive model based on the
+    discovery samples.
+License: GPL (>= 3)
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+LazyDataCompression: xz
+Depends: R (>= 4.1.0)
+Imports:
+    phyloseq,
+    Maaslin2,
+    dplyr,
+    tidyr,
+    reshape2,
+    tibble,
+    pROC,
+    caret,
+    stats,
+    utils,
+    magrittr
+Suggests:
+    ANCOMBC,
+    ALDEx2,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+URL: https://github.com/chanw0/fMRS
+BugReports: https://github.com/chanw0/fMRS/issues
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3

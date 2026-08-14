@@ -1,0 +1,7 @@
+"key","distance_method","functional_profile","n_taxa","symmetric","unit_diagonal","max_reconstruction_error","raw_size_MB","compact_size_MB","threshold_flips","n_upper_tri","flip_pct"
+"correlation__ec","correlation","ec",964,TRUE,TRUE,4.99998586809824e-05,7.63924,1.95956,321,464166,0.0691562932226833
+"correlation__ko","correlation","ko",941,TRUE,TRUE,4.99999601908725e-05,7.283712,1.869472,101,442270,0.022836728695141
+"Sorensen__ec","Sorensen","ec",964,TRUE,TRUE,4.99996956772053e-05,7.63924,1.95956,91,464166,0.0196050550880504
+"Sorensen__ko","Sorensen","ko",941,TRUE,TRUE,4.99997522612871e-05,7.283712,1.869472,12,442270,0.00271327469645239
+"wJaccard__ec","wJaccard","ec",964,TRUE,TRUE,4.99996556792646e-05,7.63924,1.95956,46,464166,0.00991024762692657
+"wJaccard__ko","wJaccard","ko",941,TRUE,TRUE,4.99998585381403e-05,7.283712,1.869472,3,442270,0.000678318674113098

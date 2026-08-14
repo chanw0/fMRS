@@ -1,0 +1,7 @@
+﻿filename,distance_method,functional_profile
+fsimilarity_correlation_ec.RData,correlation,ec
+fsimilarity_correlation_ko.RData,correlation,ko
+fsimilarity_Sorensen_ec.RData,Sorensen,ec
+fsimilarity_Sorensen_ko.RData,Sorensen,ko
+fsimilarity_wJaccard_ec.RData,wJaccard,ec
+fsimilarity_wJaccard_ko.RData,wJaccard,ko
